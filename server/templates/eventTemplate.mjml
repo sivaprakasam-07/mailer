@@ -1,0 +1,21 @@
+<mjml>
+  <mj-body>
+    <mj-section background-color="#003366" padding="20px">
+      <mj-column>
+        <mj-text font-size="20px" color="#ffffff">Your College Name</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section>
+      <mj-column>
+        <mj-text font-size="24px" font-weight="bold">{{event_name}}</mj-text>
+        <mj-text>Organized by: {{organizer}}</mj-text>
+        <mj-text>📅 {{date}} | 📍 {{venue}}</mj-text>
+        <mj-text>{{description}}</mj-text>
+        <mj-button background-color="#003366" color="#ffffff" href="{{link}}">
+          Register Now
+        </mj-button>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
